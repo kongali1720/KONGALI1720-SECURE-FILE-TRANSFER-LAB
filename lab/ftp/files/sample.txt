@@ -1,1 +1,2 @@
 KONGALI1720 FTP sample file.
+Generated for the Secure File Transfer Lab.

@@ -6,12 +6,12 @@
 | main    | yes       |
 
 ## Reporting a Vulnerability
-Educational lab. Report responsibly via email (not public issues).
-Response within 7 days.
+This is an educational lab repository. Report issues responsibly via email,
+not public issues. Response within 7 days.
 
 ## Scope
-In: lab scripts, docs, config templates.
-Out: misuse outside authorized environments.
+In scope: lab scripts, documentation, configuration templates.
+Out of scope: misuse outside authorized environments.
 
 ## Ethical Use
-Authorized, educational, defensive testing only.
+All content is for authorized, educational, defensive security testing only.

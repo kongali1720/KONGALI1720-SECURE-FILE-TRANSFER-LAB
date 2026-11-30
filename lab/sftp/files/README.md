@@ -1,2 +1,3 @@
 # SFTP Test Files
-Sample files for upload/download tests.
+
+Place sample files here for upload/download tests.

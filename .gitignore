@@ -13,4 +13,3 @@ tmp/
 *.pem
 *.key
 .env
-*.png:Zone.Identifier

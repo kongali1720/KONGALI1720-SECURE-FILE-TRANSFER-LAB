@@ -1,1 +1,2 @@
 KONGALI1720 SFTP sample file.
+Generated for the Secure File Transfer Lab.

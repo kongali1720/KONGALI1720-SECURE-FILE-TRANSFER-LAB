@@ -1,2 +1,12 @@
 # FTP Client Lab
-ftp 127.0.0.1 or lftp -u labuser 127.0.0.1. GUI: FileZilla/WinSCP.
+
+## CLI
+ftp 127.0.0.1
+lftp -u labuser 127.0.0.1
+
+## GUI
+- FileZilla (cross-platform)
+- WinSCP (Windows)
+
+## Notes
+Capture session transcripts for evidence.

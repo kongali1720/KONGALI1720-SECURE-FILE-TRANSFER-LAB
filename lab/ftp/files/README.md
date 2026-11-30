@@ -1,2 +1,4 @@
 # FTP Test Files
-Sample files for upload/download tests.
+
+Place sample files here for upload/download tests.
+Generated samples can be created via scripts/create-test-files.sh.

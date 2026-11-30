@@ -1,1 +1,2 @@
 PLACEHOLDER - replace with architecture diagram PNG.
+Windows Host -> WSL Ubuntu -> SFTP/FTP Server -> Client
