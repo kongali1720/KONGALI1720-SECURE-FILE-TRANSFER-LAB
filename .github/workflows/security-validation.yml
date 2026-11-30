@@ -17,6 +17,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Run Python unit tests
+        run: |
+          python3 -m unittest discover -s tests -v
+
       - name: Validate shell scripts
         run: |
           find scripts -type f -name "*.sh" -print0 |
