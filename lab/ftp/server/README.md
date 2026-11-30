@@ -1,3 +1,5 @@
 # FTP Server Lab
-
-Use a dedicated local test account and synthetic files. Keep FTP isolated. Avoid anonymous access and plaintext credentials on untrusted networks. Prefer encrypted alternatives for sensitive transfers.
+sudo apt install -y vsftpd
+/etc/vsftpd.conf: anonymous_enable=NO local_enable=YES write_enable=YES
+chroot_local_user=YES allow_writeable_chroot=YES pasv_enable=YES
+pasv_min_port=40000 pasv_max_port=40100

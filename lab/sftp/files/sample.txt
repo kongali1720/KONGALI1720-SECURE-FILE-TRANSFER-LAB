@@ -1,1 +1,1 @@
-KONGALI1720 Secure Transfer Lab - synthetic test data
+KONGALI1720 SFTP sample file.

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
-for t in git ssh sftp scp curl wget sha256sum ss ip python3; do
-  if command -v "$t" >/dev/null 2>&1; then echo "[FOUND] $t: $(command -v "$t")"; else echo "[MISSING] $t"; fi
-done
+set -uo pipefail
+check() { command -v "$1" >/dev/null 2>&1 && echo "[OK]  $1" || echo "[MISSING] $1"; }
+for t in ssh sftp sshd ftp lftp ufw sha256sum; do check "$t"; done
+ssh -V 2>&1 || true

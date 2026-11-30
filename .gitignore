@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+*.tmp
+tmp/
+*.pem
+*.key
+.env
+*.png:Zone.Identifier
