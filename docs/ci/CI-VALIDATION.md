@@ -1,19 +1,15 @@
-# Continuous Integration Validation
+# CI Validation
 
-This repository uses GitHub Actions to perform basic automated checks.
+## Purpose
+Automatically validate repo structure and scripts on every push.
 
-## Validation Scope
+## Pipeline
+- Checkout
+- Run tests/test-structure.sh
+- Lint shell scripts (shellcheck)
+- Run Python tests (pytest)
 
-- Shell syntax validation for scripts.
-- Required repository structure verification.
-- Required project files verification.
-
-## Workflow
-
-The workflow runs on pushes to the main branch, feature branches,
-pull requests, and manual dispatch.
-
-## Security Scope
-
-This workflow performs static validation only. It does not connect to
-external FTP/SFTP servers or perform unauthorized network testing.
+## Local Run
+bash tests/test-structure.sh
+shellcheck scripts/*.sh
+pytest -q tests/

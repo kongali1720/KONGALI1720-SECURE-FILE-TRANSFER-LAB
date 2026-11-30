@@ -1,18 +1,16 @@
 # SSH Fundamentals
 
-## Overview
-SSH provides an encrypted protocol for remote access and related services such as SFTP.
+## What is SSH?
+Secure Shell - encrypted remote login and command execution (port 22).
 
 ## Key Concepts
-- Client and server
-- Host keys
-- User authentication
-- Public/private key pairs
-- SSH configuration
-- Known hosts
+- Host keys identify server
+- User keys authenticate client
+- Known_hosts prevents MITM
+- authorized_keys grants access
 
-## Lab
-Inspect SSH client configuration and host identity records.
-
-## Security
-Protect private keys, validate host fingerprints, disable unnecessary access, and maintain secure configuration.
+## Common Commands
+ssh user@host
+ssh-keygen -t ed25519
+ssh-copy-id user@host
+scp file user@host:/path

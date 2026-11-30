@@ -1,1 +1,2 @@
-No real credentials or sensitive information.
+KONGALI1720 SFTP test notice.
+This file is used for transfer and permission tests.

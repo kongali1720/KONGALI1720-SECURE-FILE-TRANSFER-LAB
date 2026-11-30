@@ -1,7 +1,16 @@
 # Network Architecture
 
-FTP: Client -> Control/Data Connections -> FTP Server -> Restricted Filesystem.
+## Topology
+Windows Host
+  |
+  v
+WSL2 Ubuntu
+  |- sshd (22)
+  |- vsftpd (21, 40000-40100)
 
-SFTP: Client -> SSH Encrypted Transport -> SFTP Server -> Restricted Filesystem.
+## Isolation
+- Lab network isolated from production
+- Firewall restricts inbound to 22 (and 21 if needed)
 
-Document clients, servers, network boundaries, firewall policy, and trust zones.
+## Diagram Placeholder
+Replace with real PNG in assets/ when available.

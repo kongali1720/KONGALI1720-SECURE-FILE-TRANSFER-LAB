@@ -1,0 +1,6 @@
+# Sample client config
+Host lab
+    HostName 127.0.0.1
+    User labuser
+    IdentityFile ~/.ssh/lab_ed25519
+    IdentitiesOnly yes

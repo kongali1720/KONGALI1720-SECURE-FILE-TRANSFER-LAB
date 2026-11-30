@@ -1,43 +1,23 @@
-# Security Assessment Report Template
+# Security Assessment Report
 
-## Assessment Information
-- Assessment ID:
-- Date:
+## Metadata
 - Assessor:
-- System / Lab:
+- Date:
 - Scope:
+- Environment:
 
 ## Executive Summary
-Describe the assessment objective, overall results, and major risks.
-
-## Scope
-List authorized systems, services, addresses, and exclusions.
-
-## Methodology
-Describe the approved procedures and tools used.
+Short summary of posture and key risks.
 
 ## Findings
+| ID | Finding | Severity | Evidence | Recommendation |
+|----|---------|----------|----------|----------------|
+| F1 |         | High     |          |                |
 
-### Finding 1
-- Title:
-- Severity:
-- Affected component:
-- Evidence:
-- Risk:
-- Recommendation:
-- Remediation status:
+## Risk Rating
+Overall: Low / Medium / High
 
-## Integrity Verification
-- File:
-- SHA-256 original:
-- SHA-256 received:
-- Result:
-
-## Limitations
-Describe constraints and areas not assessed.
-
-## Conclusion
-Summarize the findings and recommended next steps.
-
-## Evidence Index
-List evidence filenames, timestamps, and SHA-256 values.
+## Appendix
+- Commands run
+- Configs reviewed
+- Logs referenced

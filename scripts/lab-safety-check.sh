@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
-echo '=== Git Root ==='; git rev-parse --show-toplevel
-echo '=== Branch ==='; git branch --show-current
-echo '=== Status ==='; git status --short
-echo '=== Key-file names to review (not contents) ==='; find . -type f \( -name '*.pem' -o -name '*.key' -o -name '*.p12' -o -name '*.pfx' \) -print
+# Verify lab is safe to run destructive tests
+set -euo pipefail
+echo "[*] Checking current directory..."
+[ -f README.md ] || { echo "Not in repo root"; exit 1; }
+echo "[*] Checking git status..."
+git status --short || true
+echo "[*] Reminder: only run tests in isolated lab."

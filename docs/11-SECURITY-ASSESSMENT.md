@@ -1,12 +1,25 @@
-# Security Assessment
-1. Define authorization and scope.
-2. Inventory services and configuration.
-3. Review authentication and permissions.
-4. Review network exposure and encryption.
-5. Validate controls safely in the lab.
-6. Record evidence.
-7. Report findings and mitigations.
-8. Retest.
+# 11 - Security Assessment
 
-Each finding: ID, title, severity, description, impact,
-evidence, recommendation, status.
+## Purpose
+Structured review of lab configuration against a checklist.
+
+## Approach
+1. Inventory services (ss -tlnp)
+2. Review configs (sshd_config, vsftpd.conf)
+3. Test authentication
+4. Test permissions
+5. Review logs
+6. Produce report
+
+## Deliverables
+- docs/security/SECURITY-ASSESSMENT-CHECKLIST.md (filled)
+- docs/security/ASSESSMENT-REPORT-TEMPLATE.md (filled)
+- Evidence in evidence/logs/
+
+## Scoring
+| Area | Weight | Score |
+|------|--------|-------|
+| Auth | 30 | ? |
+| Permissions | 25 | ? |
+| Network | 25 | ? |
+| Logging | 20 | ? |

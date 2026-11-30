@@ -1,16 +1,23 @@
-# Incident Response
-File transfer incident examples:
-- Unexpected login
-- Suspicious upload or download
-- Compromised credentials
-- SSH key exposure
-- Unauthorized access
+# 12 - Incident Response
 
-Response:
-1. Preserve evidence and logs.
-2. Establish a timeline.
-3. Identify affected accounts and systems.
-4. Restrict compromised access.
-5. Rotate exposed credentials and keys.
-6. Recover from trusted sources.
-7. Validate and document.
+## Phases
+1. Preparation
+2. Identification
+3. Containment
+4. Eradication
+5. Recovery
+6. Lessons Learned
+
+## Lab Scenarios
+- Unauthorized FTP login attempts
+- Unexpected file changes (integrity alert)
+- Suspicious SSH connections
+
+## Quick Actions
+sudo last -a | head
+sudo grep 'Failed password' /var/log/auth.log
+sudo ss -tlnp
+sha256sum -c evidence-manifest.csv
+
+## Evidence
+Store timelines and logs under evidence/logs/.

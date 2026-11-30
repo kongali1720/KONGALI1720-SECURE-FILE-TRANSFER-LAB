@@ -1,18 +1,22 @@
-# MITM Threat Model
-MITM (Man-in-the-Middle) is a threat in which an intermediary
-intercepts or attempts to manipulate communications.
+# 09 - MITM Threat Model
 
-## Scenarios
-- Rogue access point
-- Untrusted network
-- DNS manipulation
-- Proxy misconfiguration
-- Unverified server identity
-- Plaintext FTP exposure
+## What is MITM?
+Man-in-the-Middle: attacker intercepts traffic between client and server.
 
-## Defensive Lab
-Use isolated systems, synthetic data, and educational traffic.
-Study trust boundaries, identity verification, warning indicators,
-host-key validation, detection, and mitigations.
+## FTP Risk
+- Credentials and files sent in cleartext
+- Trivial to sniff on shared networks
 
-Never intercept third-party traffic without explicit authorization.
+## SFTP Protection
+- SSH provides encryption + host key verification
+- Mitigates passive sniffing; still verify host keys
+
+## Threat Model Template
+| Asset | Threat | Likelihood | Impact | Mitigation |
+|-------|--------|------------|--------|------------|
+| FTP creds | Sniffing | High | High | Use SFTP/FTPS |
+| SFTP session | MITM | Low | High | Verify host key |
+| Keys | Theft | Medium | High | Passphrase + 600 |
+
+## Lab Exercise
+Use lab/mitm/scenarios/ to simulate and document observations.

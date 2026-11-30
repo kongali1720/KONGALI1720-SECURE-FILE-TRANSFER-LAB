@@ -1,0 +1,8 @@
+# Sample hardened sshd_config (excerpt)
+PermitRootLogin no
+PasswordAuthentication no
+PubkeyAuthentication yes
+MaxAuthTries 3
+AllowUsers labuser
+ClientAliveInterval 300
+Subsystem sftp /usr/lib/openssh/sftp-server

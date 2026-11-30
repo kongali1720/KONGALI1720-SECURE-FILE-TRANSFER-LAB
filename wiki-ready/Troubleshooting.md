@@ -1,19 +1,18 @@
 # Troubleshooting
 
-## Connection Failure
-Check hostname, network route, service state, port reachability, and firewall.
-
-## Authentication Failure
-Check username, authentication method, key permissions, server logs, and account restrictions.
+## SSH Connection Refused
+- Check service: systemctl status ssh
+- Check port: ss -tlnp | grep :22
+- Check firewall: ufw status
 
 ## Permission Denied
-Review ownership, group membership, directory permissions, and service access controls.
+- Verify key perms: chmod 600 ~/.ssh/id_ed25519
+- Check authorized_keys content
+- Review auth.log
 
-## Host-Key Warning
-Stop and verify the server identity independently. Do not blindly accept unexpected changes.
+## SFTP Fails After Login
+- Verify Subsystem sftp line in sshd_config
+- Restart ssh: sudo systemctl restart ssh
 
-## Integrity Mismatch
-Compare file sizes, source and destination hashes, transfer logs, and whether the correct files were tested.
-
-## Documentation
-Record the error, cause, resolution, and verification.
+## FTP Passive Mode Fails
+- Open pasv_min_port/pasv_max_port in firewall

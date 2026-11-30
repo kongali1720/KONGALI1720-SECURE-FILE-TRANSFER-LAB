@@ -1,21 +1,15 @@
 # Lab Overview
 
-## Purpose
-Build practical understanding of secure file transfer protocols and their defensive controls.
+Hands-on secure file transfer lab covering FTP, SFTP, SSH, permissions,
+network security, MITM threat modeling, TLS, assessment, and incident response.
 
-## Scope
-FTP, SFTP, SSH, client-server communications, authentication, permissions, network security, TLS, integrity verification, threat modeling, hardening, and incident response.
+## Components
+- lab/ftp, lab/sftp, lab/ssh
+- lab/network, lab/mitm
+- docs/ (14 modules)
+- exercises/ (13 hands-on)
+- scripts/ (automation)
+- evidence/ (proof)
 
-## Environment
-- Linux / WSL
-- SSH and SFTP client utilities
-- Synthetic test files
-- Local or isolated virtual machines
-- Bash utility scripts
-- SHA-256 verification
-
-## Safety
-All exercises must use authorized, isolated systems. Do not use personal files, real credentials, or third-party targets.
-
-## Completion Criteria
-Students can explain protocols, establish authorized connections, transfer test files, validate hashes, identify risks, and recommend mitigations.
+## Flow
+Setup -> Connect -> Transfer -> Test -> Assess -> Harden -> Document

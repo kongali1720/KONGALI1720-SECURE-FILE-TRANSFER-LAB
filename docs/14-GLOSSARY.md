@@ -1,15 +1,13 @@
-# Glossary
-- FTP: File Transfer Protocol
+# 14 - Glossary
+
+- FTP: File Transfer Protocol (cleartext)
 - FTPS: FTP over TLS
 - SFTP: SSH File Transfer Protocol
 - SSH: Secure Shell
 - MITM: Man-in-the-Middle
 - TLS: Transport Layer Security
-- TCP: Transmission Control Protocol
-- DNS: Domain Name System
-- NAT: Network Address Translation
+- UFW: Uncomplicated Firewall
+- chroot: Restrict process to a directory subtree
+- umask: Default permission mask
 - ACL: Access Control List
-- MFA: Multi-Factor Authentication
-- SHA-256: Cryptographic hash algorithm
-- Least Privilege: Minimum necessary access
-- Threat Model: Structured threat analysis
+- auditd: Linux audit daemon
