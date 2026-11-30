@@ -1,0 +1,15 @@
+# Glossary
+- FTP: File Transfer Protocol
+- FTPS: FTP over TLS
+- SFTP: SSH File Transfer Protocol
+- SSH: Secure Shell
+- MITM: Man-in-the-Middle
+- TLS: Transport Layer Security
+- TCP: Transmission Control Protocol
+- DNS: Domain Name System
+- NAT: Network Address Translation
+- ACL: Access Control List
+- MFA: Multi-Factor Authentication
+- SHA-256: Cryptographic hash algorithm
+- Least Privilege: Minimum necessary access
+- Threat Model: Structured threat analysis
