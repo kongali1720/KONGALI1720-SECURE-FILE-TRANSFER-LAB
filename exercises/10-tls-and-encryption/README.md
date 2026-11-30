@@ -1,13 +1,9 @@
-# Exercise 10-tls-and-encryption
 
-## Objective
-
-Compare FTP, FTPS, and SFTP. Document encryption, server identity, and authentication.
-
-## Checklist
-
-- [ ] Prepare authorized lab
-- [ ] Perform exercise
-- [ ] Record observations
-- [ ] Capture evidence
-- [ ] Document mitigation
+Exercise 10 - TLS and Encryption
+sequenceDiagram
+    participant C as Client
+    participant S as Server
+    C->>S: ClientHello
+    S-->>C: Certificate
+    C->>C: Verify chain
+    C->>S: Finished

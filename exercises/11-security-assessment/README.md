@@ -1,13 +1,4 @@
-# Exercise 11-security-assessment
 
-## Objective
-
-Perform a scoped lab assessment. Document observations, evidence, risk, and recommendations.
-
-## Checklist
-
-- [ ] Prepare authorized lab
-- [ ] Perform exercise
-- [ ] Record observations
-- [ ] Capture evidence
-- [ ] Document mitigation
+Exercise 11 - Security Assessment
+flowchart LR
+    A[Checklist] --> B[Test] --> C[Findings] --> D[Report]

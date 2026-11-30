@@ -1,15 +1,20 @@
-# Lab Overview
 
-Hands-on secure file transfer lab covering FTP, SFTP, SSH, permissions,
-network security, MITM threat modeling, TLS, assessment, and incident response.
-
-## Components
-- lab/ftp, lab/sftp, lab/ssh
-- lab/network, lab/mitm
-- docs/ (14 modules)
-- exercises/ (13 hands-on)
-- scripts/ (automation)
-- evidence/ (proof)
-
-## Flow
-Setup -> Connect -> Transfer -> Test -> Assess -> Harden -> Document
+Lab Overview
+flowchart TB
+    subgraph Learn
+      L1[FTP] 
+      L2[SFTP]
+      L3[SSH]
+    end
+    subgraph Do
+      D1[Connect]
+      D2[Transfer]
+      D3[Assess]
+      D4[Harden]
+    end
+    subgraph Prove
+      P1[Logs]
+      P2[Manifest]
+      P3[Report]
+    end
+    Learn --> Do --> Prove

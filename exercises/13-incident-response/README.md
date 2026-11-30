@@ -1,13 +1,4 @@
-# Exercise 13-incident-response
 
-## Objective
-
-Create a simulated file transfer incident timeline, preserve evidence, investigate, contain, and report.
-
-## Checklist
-
-- [ ] Prepare authorized lab
-- [ ] Perform exercise
-- [ ] Record observations
-- [ ] Capture evidence
-- [ ] Document mitigation
+Exercise 13 - Incident Response
+flowchart LR
+    P[Prepare] --> I[Identify] --> C[Contain] --> E[Eradicate] --> R[Recover] --> L[Lessons]
