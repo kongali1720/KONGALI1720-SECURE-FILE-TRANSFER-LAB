@@ -33,6 +33,13 @@ jobs:
           test -d lab
           echo "Documentation structure verified"
 
+      - name: Validate security assessment documentation
+        run: |
+          test -f docs/security/SECURITY-ASSESSMENT-CHECKLIST.md
+          test -f docs/security/ASSESSMENT-REPORT-TEMPLATE.md
+          grep -q "Incident Response" docs/security/SECURITY-ASSESSMENT-CHECKLIST.md
+          echo "Security assessment documentation verified"
+
       - name: Check required project files
         run: |
           test -f README.md
