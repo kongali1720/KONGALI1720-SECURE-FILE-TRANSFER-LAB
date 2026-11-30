@@ -49,19 +49,25 @@ It introduces traditional FTP and SSH-based SFTP, then guides learners through c
 
 ### Secure File Transfer Lab Architecture
 
-![Secure File Transfer Lab architecture](https://github.com/kongali1720/KONGALI1720-SECURE-FILE-TRANSFER-LAB/raw/main/assets/KONGALI1720-architecture.png)
+![Secure File Transfer Lab architecture](https://github.com/kongali1720/KONGALI1720-SECURE-FILE-TRANSFER-LAB/raw/main/Secure%20FTP%20and%20SFTP%20Lab%20Architecture.png)
+
+### Secure File Transfer Lab Overview
+
+![Secure File Transfer Lab overview](https://github.com/kongali1720/KONGALI1720-SECURE-FILE-TRANSFER-LAB/raw/main/Secure%20File%20Transfer%20Lab%20Architecture.png)
+
+### FTP and SFTP Workflow Infographic
+
+![FTP and SFTP workflow infographic](https://github.com/kongali1720/KONGALI1720-SECURE-FILE-TRANSFER-LAB/raw/main/Secure%20File%20Transfer%20Lab%20Infographic.png)
 
 ### FTP Flow
 
-![FTP lab workflow diagram](https://github.com/kongali1720/KONGALI1720-SECURE-FILE-TRANSFER-LAB/raw/main/assets/KONGALI1720-ftp-diagram.png)
+![FTP lab workflow diagram](https://github.com/kongali1720/KONGALI1720-SECURE-FILE-TRANSFER-LAB/raw/main/Secure%20File%20Transfer%20Lab%20Infographic01.png)
 
-### SFTP Flow
+### SFTP Flow and Neon Banner
 
-![SFTP lab workflow diagram](https://github.com/kongali1720/KONGALI1720-SECURE-FILE-TRANSFER-LAB/raw/main/assets/KONGALI1720-sftp-diagram.png)
+![SFTP lab workflow diagram](https://github.com/kongali1720/KONGALI1720-SECURE-FILE-TRANSFER-LAB/raw/main/Neon%20GitHub%20Secure%20Transfer%20Lab01.png)
 
 </div>
-
----
 
 ## ⚖️ FTP vs SFTP
 
